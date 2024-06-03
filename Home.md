@@ -2,9 +2,7 @@ Welcome to server proof of cocept wiki! Ik ga in deze sprint ontwerpen en maken 
 
 ## Mijn teamleden:
 
-Remy
-Tom
-Riley
+Remy - Tom - Riley
 
 ## DOD:
 
