@@ -1,5 +1,11 @@
 Welcome to server proof of cocept wiki! Ik ga in deze sprint ontwerpen en maken een data driven online concept voor een opdrachtgever.
 
+## Mijn teamleden:
+
+Remy
+Tom
+Riley
+
 ## DOD:
 
 1. Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
