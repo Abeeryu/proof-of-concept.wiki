@@ -6,7 +6,7 @@ De opdrachtgever was tevreden over mijn werk en over de functies die ik heb gema
 
 - Ze vonden de animatie dat ik heb gemaakt voor de footer wel tof en mooi.
 
-- Ze vonden ook de oplossing voor de read more/less button wel een goed oplossing met Js en het is de juiste maniet om het op te bouwen.
+- Ze vonden ook de oplossing voor de read more/less button wel een goed oplossing met Js en het is de juiste manier om het op te bouwen.
 
 - Ze vonden het wel goed uitziet, ook al waren een paar dingen niet volgens het ontwerp, bijv: ik heb geen icons in mijn website gebruiken voor de section forecast.
 
